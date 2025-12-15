@@ -1,8 +1,5 @@
 # TODO: This file has some extra packages (copied from a research project)
-FROM ubuntu:22.04
-
-# NOTE: Don't use ADD; ADD will decompress the file
-#COPY opencilk.tar.gz /usr/local/src/opencilk.tar.gz
+FROM ubuntu:24.04
 
 # Note that it is possible to specify a sequence of RUN commands, but there
 # are various issues with this practice. The first issue is that each separate
@@ -39,10 +36,13 @@ RUN echo "Installing packages..." \
     sudo \
     zlib1g-dev \
     > /dev/null \
-  && python -m pip list --outdated --format=freeze | grep -v '^\-e' | cut -d = -f 1 | xargs -n1 python -m pip install -U  \
+  && userdel -r ubuntu 2>&1 >/dev/null \
+  && echo "set bell-style none" >> /etc/inputrc \
   && echo "Cleaning temporary files..." \
   && rm -rf /var/lib/apt/lists/* \
   && echo "DOCKER IMAGE BUILT"
+
+#  && python -m pip list --outdated --format=freeze | grep -v '^\-e' | cut -d = -f 1 | xargs -n1 python -m pip install -U 
 
 # entrypoint is used to update uid/gid and then run the users command
 COPY entrypoint.sh /entrypoint.sh

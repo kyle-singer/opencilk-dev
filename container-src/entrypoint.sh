@@ -52,7 +52,7 @@ fi
 # In case files are mounted to the home directory, the skel files
 # may not be copied by useradd. Remedy this here, but don't overwrite
 # existing files.
-cp -nRT /etc/skel ${USR_HOME}/
+cp -RT --update=none /etc/skel ${USR_HOME}/
 
 # Make sure we reference some apt install/update/etc. recording functions
 # for convenience
@@ -70,7 +70,7 @@ DCKR_UID=$(id -u ${DCKR_UNAME})
 groupmod -g ${HOST_GID} ${DCKR_UNAME} > /dev/null 2>&1
 # Find everything owned by the user we just created (likely just USR_HOME)
 # and change the ownership to match the host user and group id numbers.
-find / -mount -uid ${DCKR_UID} -exec chown ${HOST_UID}.${HOST_GID} {} \;
+find / -mount -uid ${DCKR_UID} -exec chown ${HOST_UID}:${HOST_GID} {} \;
 
 # The files we copied from /etc/skel are owned by root; fix that.
 chown -R ${DCKR_UNAME}: ${USR_HOME}
