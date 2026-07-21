@@ -36,10 +36,14 @@ export CXX="${COMPILER_DIR}/clang++"
 declare -A PREFIX_TO_RSRC_DIR
 PREFIX_TO_RSRC_DIR[sleep]=sleep-build
 PREFIX_TO_RSRC_DIR[nosleep]=no-sleep-build
+PREFIX_TO_RSRC_DIR[base-sleep]=base-sleep-build
+PREFIX_TO_RSRC_DIR[base-nosleep]=base-no-sleep-build
 
 declare -A PREFIX_TO_FLAGS
 PREFIX_TO_FLAGS[sleep]="-DVANILLA_THIEF_SLEEP=1 ${CILKSCALE} -mcx16"
-PREFIX_TO_FLAGS[nosleep]="-DENABLE_THIEF_SLEEP=0 -DPARLAY_STYLE_SLEEP=1 ${CILKSCALE} -mcx16"
+PREFIX_TO_FLAGS[nosleep]="-DENABLE_THIEF_SLEEP=0 ${CILKSCALE} -mcx16"
+PREFIX_TO_FLAGS[base-sleep]="-DVANILLA_THIEF_SLEEP=1 ${CILKSCALE} -mcx16"
+PREFIX_TO_FLAGS[base-nosleep]="-DENABLE_THIEF_SLEEP=0 ${CILKSCALE} -mcx16"
 
 VERSIONS="${!PREFIX_TO_RSRC_DIR[@]}"
 if [[ $# -gt 0 ]]; then
