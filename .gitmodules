@@ -7,3 +7,6 @@
 [submodule "src/cheetah"]
 	path = src/cheetah
 	url = git@github.com:kyle-singer/cheetah
+[submodule "src/baseline-cheetah"]
+	path = src/baseline-cheetah
+	url = git@github.com:kyle-singer/cheetah
