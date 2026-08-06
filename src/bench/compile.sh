@@ -38,12 +38,20 @@ PREFIX_TO_RSRC_DIR[sleep]=sleep-build
 PREFIX_TO_RSRC_DIR[nosleep]=no-sleep-build
 PREFIX_TO_RSRC_DIR[base-sleep]=base-sleep-build
 PREFIX_TO_RSRC_DIR[base-nosleep]=base-no-sleep-build
+PREFIX_TO_RSRC_DIR[yield-sleep]=yield-sleep-build
+PREFIX_TO_RSRC_DIR[yield-nosleep]=yield-no-sleep-build
+PREFIX_TO_RSRC_DIR[base-yield-sleep]=base-yield-sleep-build
+PREFIX_TO_RSRC_DIR[base-yield-nosleep]=base-yield-no-sleep-build
 
 declare -A PREFIX_TO_FLAGS
 PREFIX_TO_FLAGS[sleep]="-DVANILLA_THIEF_SLEEP=1 ${CILKSCALE} -mcx16"
 PREFIX_TO_FLAGS[nosleep]="-DENABLE_THIEF_SLEEP=0 ${CILKSCALE} -mcx16"
 PREFIX_TO_FLAGS[base-sleep]="-DVANILLA_THIEF_SLEEP=1 ${CILKSCALE} -mcx16"
 PREFIX_TO_FLAGS[base-nosleep]="-DENABLE_THIEF_SLEEP=0 ${CILKSCALE} -mcx16"
+PREFIX_TO_FLAGS[yield-sleep]="-DVANILLA_THIEF_SLEEP=1 ${CILKSCALE} -mcx16"
+PREFIX_TO_FLAGS[yield-nosleep]="-DENABLE_THIEF_SLEEP=0 ${CILKSCALE} -mcx16"
+PREFIX_TO_FLAGS[base-yield-sleep]="-DVANILLA_THIEF_SLEEP=1 ${CILKSCALE} -mcx16"
+PREFIX_TO_FLAGS[base-yield-nosleep]="-DENABLE_THIEF_SLEEP=0 ${CILKSCALE} -mcx16"
 
 VERSIONS="${!PREFIX_TO_RSRC_DIR[@]}"
 if [[ $# -gt 0 ]]; then
