@@ -1,0 +1,280 @@
+--base-nosleep-chol.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [2.778741, 2.905789, 3.009343, 3.055872, 3.045338, 2.956691, 2.968875, 3.045041, 3.018743, 3.146985, 2.8971, 3.054895, 2.920897, 2.938461, 2.980585, 2.843544, 2.480437, 3.021897, 3.057817, 3.045251]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-sleep-chol.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [1.468985, 1.76183, 1.517918, 1.451766, 1.579136, 1.523326, 1.481814, 1.536362, 1.424698, 1.538578, 1.59393, 1.552121, 1.454592, 1.553681, 1.49167, 1.490923, 1.499073, 1.50629, 1.576482, 1.571966]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-yield-nosleep-chol.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.242144, 0.240823, 0.244621, 0.241933, 0.241913, 0.24307, 0.241973, 0.24238, 0.242971, 0.243516, 0.243988, 0.243189, 0.243735, 0.245209, 0.245187, 0.243855, 0.245124, 0.243943, 0.246393, 0.246423]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-yield-sleep-chol.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.241415, 0.241959, 0.243299, 0.241725, 0.242861, 0.242009, 0.243475, 0.242956, 0.244353, 0.244059, 0.244349, 0.245269, 0.244641, 0.246509, 0.244808, 0.241635, 0.246526, 0.251011, 0.245372, 0.245093]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--nosleep-chol.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [3.167886, 2.986436, 2.900781, 2.983875, 2.961374, 3.041988, 2.392816, 2.915192, 2.808703, 2.764106, 2.886655, 3.029075, 2.948261, 2.661799, 2.650696, 2.649334, 2.909367, 2.933877, 2.631616, 2.573571]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--sleep-chol.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [1.425809, 1.412177, 1.576884, 1.59792, 1.408556, 1.265373, 1.3198, 1.488805, 1.448112, 1.445968, 1.361336, 1.41281, 1.405487, 1.482247, 1.443401, 1.544063, 1.391486, 1.548175, 1.461804, 1.460854]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--yield-nosleep-chol.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.236111, 0.236983, 0.238167, 0.237481, 0.239114, 0.240165, 0.238284, 0.239448, 0.239892, 0.240574, 0.240357, 0.239344, 0.239655, 0.24724, 0.240081, 0.240201, 0.240127, 0.240248, 0.24073, 0.240826]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--yield-sleep-chol.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.235099, 0.237787, 0.238214, 0.239146, 0.244328, 0.238473, 0.243945, 0.238077, 0.239529, 0.239353, 0.239789, 0.239838, 0.24009, 0.251928, 0.23897, 0.240359, 0.241824, 0.249771, 0.241804, 0.240464]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-nosleep-ms.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.415292, 0.369813, 0.364381, 0.400754, 0.370986, 0.401755, 0.415589, 0.373166, 0.372559, 0.351966, 0.351664, 0.392691, 0.395371, 0.358729, 0.344063, 0.365861, 0.353567, 0.377335, 0.332081, 0.388866]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-sleep-ms.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.377221, 0.381897, 0.33739, 0.348646, 0.352439, 0.34652, 0.369436, 0.34, 0.365205, 0.365145, 0.349982, 0.382393, 0.328883, 0.366146, 0.379481, 0.367444, 0.350518, 0.409008, 0.386339, 0.375206]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-yield-nosleep-ms.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.195431, 0.198708, 0.196575, 0.195032, 0.195457, 0.196369, 0.197731, 0.195706, 0.206711, 0.194912, 0.194408, 0.196681, 0.196876, 0.196251, 0.195542, 0.196015, 0.195497, 0.195075, 0.196252, 0.194568]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-yield-sleep-ms.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.197179, 0.197686, 0.197147, 0.19666, 0.196638, 0.196364, 0.196788, 0.196322, 0.196246, 0.197467, 0.196452, 0.196506, 0.196175, 0.19674, 0.197691, 0.19696, 0.196417, 0.196382, 0.195522, 0.196676]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--nosleep-ms.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.350065, 0.540945, 0.538472, 0.349581, 0.545547, 0.352899, 0.352004, 0.322413, 0.346721, 0.322102, 0.31606, 0.349298, 0.351744, 0.442636, 0.409327, 0.313007, 0.322334, 0.482193, 0.345382, 0.32745]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--sleep-ms.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.606967, 0.49704, 0.340191, 0.578293, 0.453616, 0.3519, 0.37193, 0.345916, 0.382175, 0.469466, 0.343531, 0.319319, 0.358015, 0.3307, 0.319635, 0.298401, 0.331359, 0.330413, 0.370769, 0.346091]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--yield-nosleep-ms.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.195615, 0.19897, 0.197348, 0.195054, 0.195401, 0.195218, 0.195404, 0.194756, 0.198298, 0.195738, 0.221046, 0.195002, 0.195568, 0.195665, 0.220181, 0.193138, 0.195518, 0.19444, 0.195685, 0.195839]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--yield-sleep-ms.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.19855, 0.198523, 0.198306, 0.198763, 0.199296, 0.199195, 0.198862, 0.199428, 0.200133, 0.201008, 0.19908, 0.198768, 0.199017, 0.196382, 0.199288, 0.199434, 0.199818, 0.199402, 0.1976, 0.198226]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-nosleep-qsort.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [3.68105, 3.83893, 3.77993, 3.8301, 3.94393, 3.88821, 4.10493, 3.67393, 3.62658, 4.27026, 4.48553, 3.67793, 3.58293, 3.93074, 3.71651, 3.51423, 3.75006, 3.66395, 3.81662, 3.75093]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-sleep-qsort.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.970856, 0.87466, 0.726958, 0.901233, 0.948818, 0.875997, 0.916329, 0.746003, 0.850993, 0.746609, 0.704213, 0.869895, 0.878074, 0.886998, 0.887442, 0.916854, 0.828014, 0.837006, 0.811377, 0.800368]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-yield-nosleep-qsort.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.470481, 0.480291, 0.482461, 0.468653, 0.479777, 0.468524, 0.470689, 0.470329, 0.478396, 0.484668, 0.473581, 0.474058, 0.480732, 0.474307, 0.470854, 0.479144, 0.484926, 0.47435, 0.473468, 0.479406]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-yield-sleep-qsort.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.480585, 0.469403, 0.47705, 0.474788, 0.473702, 0.481207, 0.479717, 0.476612, 0.476356, 0.465383, 0.492066, 0.464003, 0.467775, 0.471614, 0.462522, 0.475144, 0.481227, 0.472341, 0.491114, 0.458674]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--nosleep-qsort.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [4.00093, 3.61094, 3.97405, 3.55465, 3.85421, 3.67242, 3.83993, 4.03898, 3.75611, 3.93496, 3.79894, 3.86593, 3.56162, 4.03693, 3.62193, 3.91894, 3.78394, 4.10497, 4.0247, 3.62394]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--sleep-qsort.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.7541, 0.948111, 0.803582, 0.829707, 0.708681, 0.909928, 0.877003, 0.945618, 0.910267, 0.96702, 0.804004, 0.859129, 0.791505, 0.819574, 0.704882, 0.845553, 0.771063, 0.914338, 0.888296, 0.79427]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--yield-nosleep-qsort.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.469634, 0.467646, 0.472479, 0.47415, 0.47339, 0.468729, 0.472232, 0.476027, 0.470259, 0.471817, 0.469958, 0.470301, 0.472081, 0.473499, 0.470047, 0.477469, 0.480108, 0.473834, 0.471638, 0.475339]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--yield-sleep-qsort.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.466002, 0.471842, 0.486884, 0.470196, 0.474709, 0.468228, 0.469023, 0.478028, 0.477477, 0.473523, 0.503097, 0.482595, 0.496415, 0.487186, 0.469047, 0.479069, 0.493085, 0.464429, 0.491115, 0.467938]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-nosleep-fib.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.227394, 0.213403, 0.211829, 0.267756, 0.175949, 0.217065, 0.204365, 0.19984, 0.195473, 0.172672, 0.202541, 0.235393, 0.172369, 0.198998, 0.185841, 0.195155, 0.172012, 0.188469, 0.19641, 0.171661]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-sleep-fib.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.233214, 0.209217, 0.202075, 0.183408, 0.188102, 0.215369, 0.240504, 0.178877, 0.18678, 0.192525, 0.199668, 0.221987, 0.219786, 0.174253, 0.181707, 0.171976, 0.173218, 0.202811, 0.190152, 0.193439]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-yield-nosleep-fib.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.157885, 0.149974, 0.150198, 0.150292, 0.150166, 0.16162, 0.150879, 0.150348, 0.150553, 0.151008, 0.150387, 0.149599, 0.150653, 0.149832, 0.150349, 0.157265, 0.151025, 0.163699, 0.151026, 0.163929]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-yield-sleep-fib.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.175299, 0.153366, 0.163995, 0.151236, 0.151011, 0.152347, 0.161036, 0.152602, 0.153411, 0.16323, 0.1517, 0.162874, 0.149926, 0.150632, 0.149612, 0.151988, 0.151139, 0.16211, 0.152249, 0.150278]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--nosleep-fib.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.596974, 0.219387, 0.249005, 0.310191, 0.265825, 0.202287, 0.396259, 0.254815, 0.19844, 0.372105, 0.156057, 0.394663, 0.196176, 0.189237, 0.282131, 0.252078, 0.246655, 0.415023, 0.26696, 0.212989]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--sleep-fib.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.359404, 0.303338, 0.248886, 0.216431, 0.30002, 0.412381, 0.210708, 0.189644, 0.337709, 0.158212, 0.235061, 0.411967, 0.237046, 0.26127, 0.210265, 0.212185, 0.188261, 0.240659, 0.184624, 0.158837]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--yield-nosleep-fib.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.164268, 0.159924, 0.163956, 0.148375, 0.160131, 0.157053, 0.150024, 0.13839, 0.145684, 0.141653, 0.135013, 0.138633, 0.139043, 0.138881, 0.141561, 0.152969, 0.144082, 0.137205, 0.135369, 0.13903]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--yield-sleep-fib.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.162481, 0.159034, 0.140687, 0.138626, 0.137841, 0.144023, 0.147791, 0.141403, 0.148737, 0.143783, 0.135865, 0.138643, 0.141187, 0.139426, 0.141138, 0.141997, 0.143312, 0.142554, 0.139079, 0.138373]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-nosleep-smm.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [4.76782, 4.571733, 4.588653, 4.644694, 4.600773, 4.73464, 4.577828, 4.702493, 4.72696, 5.039871, 5.031202, 4.895699, 4.936932, 4.970449, 5.481276, 4.61966, 4.686845, 4.656182, 4.694503, 4.662483]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-sleep-smm.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [1.358792, 1.341613, 1.330942, 1.349672, 1.369563, 1.339159, 1.319343, 1.265111, 1.329521, 1.334278, 1.298829, 1.387197, 1.32211, 1.324482, 1.337254, 1.297897, 1.228393, 1.318883, 1.317923, 1.3547]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-yield-nosleep-smm.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.990484, 0.99418, 0.973111, 0.990869, 0.990009, 0.984561, 0.987662, 0.983522, 0.985872, 0.983851, 0.994376, 0.996969, 0.989731, 0.978413, 1.000863, 1.00424, 0.993441, 1.001302, 0.998479, 1.030759]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-yield-sleep-smm.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.979476, 0.95932, 0.950225, 0.951457, 0.942865, 0.967626, 0.963839, 0.993979, 0.95397, 0.976961, 0.965062, 0.971043, 0.969156, 0.993194, 0.982356, 0.987997, 0.955719, 0.955715, 0.968237, 0.974661]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--nosleep-smm.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [4.683279, 4.627144, 4.582463, 4.662425, 4.572045, 4.569781, 4.643524, 4.596342, 4.64283, 4.606642, 4.615458, 4.685017, 4.908958, 4.922412, 4.981276, 4.97838, 4.862593, 4.947135, 4.996356, 4.617833]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--sleep-smm.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [1.350249, 1.336411, 1.307382, 1.293813, 1.347118, 1.309077, 1.350459, 1.308432, 1.247075, 1.253863, 1.250384, 1.325106, 1.341858, 1.338628, 1.343122, 1.256188, 1.286191, 1.298733, 1.301249, 1.308532]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--yield-nosleep-smm.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.996286, 0.996101, 1.013794, 0.999387, 0.987975, 1.005784, 0.999014, 0.992266, 0.976272, 0.99281, 0.981845, 0.98571, 0.994749, 0.999415, 1.000673, 0.98193, 0.999403, 0.998212, 0.994567, 0.998862]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--yield-sleep-smm.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.956679, 0.95806, 0.955283, 0.950196, 0.959351, 1.021296, 0.96035, 0.967431, 0.956505, 0.978529, 0.98977, 0.973644, 0.991032, 0.991681, 0.969426, 0.962694, 0.981863, 0.956172, 0.980126, 0.977915]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-nosleep-lu.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [3.555952, 3.649451, 3.819228, 3.465546, 3.572407, 3.616363, 3.258819, 3.629515, 3.543626, 3.441484, 3.352468, 3.117489, 3.387877, 3.680307, 3.760275, 3.572747, 3.184249, 3.616373, 3.537019, 3.27418]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-sleep-lu.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [2.588299, 2.114901, 2.337579, 2.233699, 2.306034, 2.37296, 2.322417, 2.350066, 2.010108, 2.466997, 2.222898, 2.277482, 2.269709, 2.215621, 2.430912, 2.462886, 2.136796, 2.167747, 2.345067, 2.203747]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-yield-nosleep-lu.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.567744, 0.546607, 0.547214, 0.544386, 0.566041, 0.546255, 0.547146, 0.544078, 0.565795, 0.544557, 0.543691, 0.561872, 0.561819, 0.544378, 0.552419, 0.546032, 0.543925, 0.543692, 0.54392, 0.547013]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-yield-sleep-lu.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.563404, 0.561987, 0.544762, 0.543317, 0.568012, 0.562534, 0.54399, 0.544318, 0.560868, 0.545591, 0.54507, 0.546507, 0.54355, 0.563857, 0.543064, 0.567849, 0.545933, 0.562907, 0.563463, 0.561754]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--nosleep-lu.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [3.663566, 3.102524, 3.272424, 3.528303, 3.631752, 3.279057, 3.570965, 3.398704, 3.53179, 3.725043, 3.583208, 3.289316, 3.544837, 3.745895, 3.257541, 3.315938, 3.342887, 3.299459, 2.893466, 3.359594]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--sleep-lu.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [2.030287, 2.110049, 2.129472, 2.132039, 2.201245, 2.495128, 2.48002, 2.513879, 2.419829, 2.28085, 2.415719, 2.171232, 2.23255, 2.269439, 2.400328, 2.420842, 2.086685, 2.190924, 2.296282, 2.290759]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--yield-nosleep-lu.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.539011, 0.541365, 0.541733, 0.544186, 0.539006, 0.540032, 0.541256, 0.542346, 0.540318, 0.539516, 0.552682, 0.538339, 0.538419, 0.542092, 0.540251, 0.538799, 0.539429, 0.549617, 0.539245, 0.538789]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--yield-sleep-lu.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.565362, 0.541499, 0.541142, 0.563123, 0.540625, 0.539893, 0.540819, 0.541555, 0.541137, 0.54165, 0.541045, 0.539962, 0.542541, 0.563263, 0.541392, 0.54321, 0.541145, 0.541086, 0.53936, 0.54039]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-nosleep-nqueens.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.184318, 0.187772, 0.201929, 0.190005, 0.181031, 0.179131, 0.187765, 0.169988, 0.189448, 0.16658, 0.169318, 0.183732, 0.172858, 0.186451, 0.168976, 0.202692, 0.167994, 0.178544, 0.188916, 0.193433]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-sleep-nqueens.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.181615, 0.189694, 0.174945, 0.202668, 0.186719, 0.182125, 0.210052, 0.201797, 0.175862, 0.190377, 0.185554, 0.195542, 0.168641, 0.168887, 0.181926, 0.189821, 0.170469, 0.220805, 0.165708, 0.166627]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-yield-nosleep-nqueens.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.148344, 0.145494, 0.145102, 0.145804, 0.147192, 0.146278, 0.145258, 0.146191, 0.145875, 0.146502, 0.146389, 0.14616, 0.144795, 0.149403, 0.148031, 0.145981, 0.144798, 0.146499, 0.147746, 0.145986]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--base-yield-sleep-nqueens.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.146041, 0.146813, 0.145645, 0.144577, 0.144908, 0.145773, 0.144621, 0.147751, 0.146521, 0.144912, 0.146585, 0.145621, 0.155655, 0.156523, 0.145859, 0.146728, 0.146016, 0.145114, 0.146342, 0.145632]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--nosleep-nqueens.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.332499, 0.247033, 0.383472, 0.323928, 0.292043, 0.290729, 0.404894, 0.267623, 0.252323, 0.231297, 0.232294, 0.344538, 0.16804, 0.310471, 0.403698, 0.238009, 0.193195, 0.198803, 0.265638, 0.295244]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--sleep-nqueens.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.295941, 0.46221, 0.407304, 0.328012, 0.277018, 0.172957, 0.39482, 0.348422, 0.321818, 0.294596, 0.35166, 0.20331, 0.198126, 0.293538, 0.318854, 0.258196, 0.254006, 0.170696, 0.357316, 0.278825]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--yield-nosleep-nqueens.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.170869, 0.152843, 0.15473, 0.156308, 0.156217, 0.161334, 0.151427, 0.151947, 0.147453, 0.154025, 0.152629, 0.147293, 0.149835, 0.153611, 0.15371, 0.150805, 0.154822, 0.147575, 0.151644, 0.150811]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []
+--yield-sleep-nqueens.log--
+Avg exec (bench): NaN (NaN, NaN%)
+#Raw Avg exec (bench): [0.156731, 0.158152, 0.152889, 0.157899, 0.157391, 0.16642, 0.15783, 0.153811, 0.156532, 0.146505, 0.150454, 0.14578, 0.148135, 0.152738, 0.152177, 0.145356, 0.15487, 0.156327, 0.14874, 0.150598]
+Thread (cilkified regions): NaN (NaN, NaN%)
+#Raw Thread (cilkified regions): []

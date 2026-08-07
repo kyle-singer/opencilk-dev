@@ -1,4 +1,3 @@
-# TODO: This file has some extra packages (copied from a research project)
 FROM ubuntu:24.04
 
 # Note that it is possible to specify a sequence of RUN commands, but there
@@ -16,6 +15,7 @@ RUN echo "Installing packages..." \
   && apt-get update -qq > /dev/null \
   && apt-get install -qqy --no-install-recommends \
     bazel-bootstrap \
+    bsdextrautils \
     clang \
     cmake \
     curl \
@@ -23,8 +23,6 @@ RUN echo "Installing packages..." \
     git-lfs \
     libjemalloc-dev \
     libgoogle-perftools-dev \
-    libopenmpi-dev \
-    libpowercap-dev \
     libpython3-stdlib \
     libpython3-dev \
     libssl-dev \
@@ -32,8 +30,22 @@ RUN echo "Installing packages..." \
     make \
     python-is-python3 \
     python3 \
+    python3-dev \
+    python3-numpy \
+    python3-optuna \
     python3-pip \
+    python3-pybind11 \
+    python3-venv \
+    pybind11-dev \
+    software-properties-common \
     sudo \
+    texlive-fonts-extra \
+    texlive-latex-base \
+    texlive-latex-extra \
+    texlive-latex-recommended \
+    texlive-plain-generic \
+    texlive-publishers \
+    vim \
     zlib1g-dev \
     > /dev/null \
   && userdel -r ubuntu 2>&1 >/dev/null \
@@ -42,11 +54,9 @@ RUN echo "Installing packages..." \
   && rm -rf /var/lib/apt/lists/* \
   && echo "DOCKER IMAGE BUILT"
 
-#  && python -m pip list --outdated --format=freeze | grep -v '^\-e' | cut -d = -f 1 | xargs -n1 python -m pip install -U 
-
 # entrypoint is used to update uid/gid and then run the users command
 COPY entrypoint.sh /entrypoint.sh
 ENTRYPOINT ["/entrypoint.sh"]
-CMD /bin/bash
+CMD ["/bin/bash"]
 
 COPY apt-recording-funcs /etc/skel/.apt-recording
