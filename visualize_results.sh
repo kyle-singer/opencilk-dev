@@ -18,7 +18,7 @@ VIS_FILE=results.csv
 
 PAGER=more
 if which less 2>&1 > /dev/null; then
-  PAGER=less
+  PAGER="less -S"
 fi
 
 # Parse command line arguments

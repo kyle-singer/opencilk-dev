@@ -9,8 +9,10 @@ FROM ubuntu:24.04
 # causing the Docker image to increase in size.
 
 # Step 1: Install build dependencies (TODO: may be possible to install less)
-# Step 2: Untar, build, and install OpenCilk
+# Step 2: Remove the default ubuntu user
 # Step 3: Remove the build files and apt-get cache files
+# Step 4: Remove messagebus from statoverride if the group does not exist
+#         (this fixes some issues with apt/dpkg)
 RUN echo "Installing packages..." \
   && apt-get update -qq > /dev/null \
   && apt-get install -qqy --no-install-recommends \
@@ -21,6 +23,7 @@ RUN echo "Installing packages..." \
     curl \
     git \
     git-lfs \
+    less \
     libjemalloc-dev \
     libgoogle-perftools-dev \
     libpython3-stdlib \

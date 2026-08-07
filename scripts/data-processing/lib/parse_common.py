@@ -85,7 +85,8 @@ def parse_line_for_common_stats(line: str, data: DataArrays) -> None:
 
 def parse_from_file(
         line_parser: Callable[[str, DataArrays], None], filename: str, vsn: str,
-        bench: str, outlogfile: Optional[str] = None
+        bench: str, outlogfile: Optional[str] = None, skip_n: int = 0,
+        skip_last_n: int = 0
     ) -> pd.DataFrame:
 
     d: DataArrays = DataArrays()
@@ -105,14 +106,16 @@ def parse_from_file(
             for sock,vals in d.pkg_energy.items():
               print_stats(f"Cilkified Pkg{sock} Energy (Joules)", vals, out)
 
+
+    end_idx = len(d.exec_time) - skip_last_n if skip_last_n >= 0 else -skip_last_n
     
     all_but_energy = {
-        "vsn": [vsn], "bench": [bench], "exec": [d.exec_time],
+        "vsn": [vsn], "bench": [bench], "exec": [d.exec_time[skip_n:end_idx]],
         "cilk_thread":
-            [d.cilk_thread_time] if d.cilk_thread_time else None,
+          [d.cilk_thread_time[skip_n:end_idx]] if d.cilk_thread_time else None,
     }
 
-    energy = { f"cilk_energy{sock}": [vals] for sock,vals in d.pkg_energy.items() }
+    energy = { f"cilk_energy{sock}": [vals[skip_n:end_idx]] for sock,vals in d.pkg_energy.items() }
 
     return pd.DataFrame({ **all_but_energy, **energy })
 
@@ -120,7 +123,8 @@ def parse_all_benches(
         vsns: list[str], benches: list[str],
         line_parser: Callable[[str, DataArrays], None],
         path: Optional[str] = None,
-        outlogfile: Optional[str] = None
+        outlogfile: Optional[str] = None, skip_n: int = 0,
+        skip_last_n: int = 0
     ) -> pd.DataFrame:
 
     path = path if path else "./"
@@ -138,7 +142,8 @@ def parse_all_benches(
                 data_table,
                 parse_from_file(
                     line_parser=line_parser, filename=filename, vsn=vsn,
-                    bench=bench, outlogfile=outlogfile
+                    bench=bench, outlogfile=outlogfile, skip_n=skip_n,
+                    skip_last_n=skip_last_n
                 )
             ])
 

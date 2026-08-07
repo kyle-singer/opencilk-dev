@@ -18,6 +18,15 @@ if len(sys.argv) > 1:
   if results_path_str[-1] != '/':
       results_path_str += '/'
 
+drop_n = 0
+if len(sys.argv) > 2:
+    drop_n = int(sys.argv[2])
+    drop_n = max(drop_n, 0)
+
+drop_n_end = 0
+if len(sys.argv) > 3:
+    drop_n_end = int(sys.argv[3])
+
 # Hack to be able to import bench_cfg
 current_dir = os.path.dirname(os.path.abspath(__file__))
 # os.path.join appropriately handles an absolute path as arg 2
@@ -26,7 +35,6 @@ results_dir = os.path.join(current_dir, results_path_str)
 sys.path.append(results_dir)
 
 from bench_cfg import *
-
 
 vsn_sort = {
   "base-nosleep": 0,
@@ -93,7 +101,7 @@ def main(argv: list[str], argc: int) -> int:
             data_table,
             cmn.parse_all_benches(
                 rts_versions, cilk5_benches, cilk5.parse_line,
-                config_path["cilk5"], "cilk5.log"
+                config_path["cilk5"], "cilk5.log", drop_n, drop_n_end
             )
         ])
 
@@ -204,7 +212,7 @@ def main(argv: list[str], argc: int) -> int:
     latex_out.write("left adjacent value (higher is better).}\n\n")
     latex_out.write("\\end{figure*}\n\n")
     latex_out.write("\\end{document}\n")
-  exec_thrd_csv_data.to_csv("results.csv")
+  exec_thrd_csv_data.to_csv("results.csv", mode="a")
 
   return 0
 
