@@ -111,13 +111,16 @@ if [ ${BUILD_CILK5} -eq 1 ]; then
       for prefix in ${VERSIONS}; do
 
         OUT_DIR=${BUILD_DIR}/cilkbench/cilk5/${prefix}
+        OUT_OBJS_DIR=${OUT_DIR}/objs
         rm -rf ${OUT_DIR}
         mkdir -p ${OUT_DIR}
+        mkdir -p ${OUT_OBJS_DIR}
 
         CILKFLAG="-O3 ${COMMON_FLAGS} -fopencilk --opencilk-resource-dir=${CHEETAH_ROOT}/${PREFIX_TO_RSRC_DIR[${prefix}]} ${PREFIX_TO_FLAGS[${prefix}]} ${CILKSCALE}" make clean
         set -x
         CILKFLAG="-O3 ${COMMON_FLAGS} -fopencilk --opencilk-resource-dir=${CHEETAH_ROOT}/${PREFIX_TO_RSRC_DIR[${prefix}]} ${PREFIX_TO_FLAGS[${prefix}]} ${CILKSCALE}" EXTRA_LDLIBS="${CILKSCALE} ${COMMON_LDFLAGS}" make -B
     
+        mv *.o ${OUT_OBJS_DIR}
         for target in ${TARGETS}; do
             mv ${target} ${OUT_DIR}/
         done

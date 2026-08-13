@@ -28,7 +28,7 @@ HANDCOMP_BENCHES="fib mm_dac nqueens cilksort"
 COMMON_CFLAGS="-Wall -O3"
 COMMON_RUNTIME_CFLAGS="${COMMON_CFLAGS} -D_DEBUG -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -fno-semantic-interposition -Werror=date-time -Werror=unguarded-availability-new -Wextra -Wno-unused-parameter -Wwrite-strings -Wmissing-field-initializers -Wimplicit-fallthrough -Wcovered-switch-default -Wno-comment -Wstring-conversion -Wmisleading-indentation -Wctad-maybe-unsupported -ffunction-sections -fdata-sections -DNDEBUG -fPIC -mcx16"
 
-CMAKE_ARGS="-DCMAKE_C_COMPILER=${C_COMPILER} -DCMAKE_CXX_COMPILER=${CXX_COMPILER} -DLLVM_CONFIG_PATH=${LLVM_CONFIG} -DCMAKE_EXPORT_COMPILE_COMMANDS=On"
+CMAKE_ARGS="-DCMAKE_C_COMPILER=${C_COMPILER} -DCMAKE_CXX_COMPILER=${CXX_COMPILER} -DLLVM_CONFIG_PATH=${LLVM_CONFIG} -DCMAKE_EXPORT_COMPILE_COMMANDS=On -DCMAKE_BUILD_TYPE=Release"
 
 declare -A PREFIX_TO_RSRC_DIR
 PREFIX_TO_RSRC_DIR[vanilla-sleep]=sleep-build

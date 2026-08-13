@@ -62,6 +62,7 @@ strassen: getoptions.o strassen.o
 loop-matmul: loop-matmul.o
 qsort: qsort.o
 qsort-base-case: qsort-base-case.o
+fib: fib.o
 
 fft cholesky : LDLIBS += -lm
 
