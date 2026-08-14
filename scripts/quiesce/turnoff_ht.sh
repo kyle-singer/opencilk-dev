@@ -56,7 +56,7 @@ while [[ $# -gt 0 ]]; do
   esac
 done
 
-for cpunum in $(cat /sys/devices/system/cpu/cpu*/topology/thread_siblings_list | cut -s -d, -f2- | tr ',' '\n' | sort -un)
+for cpunum in $(cat /sys/devices/system/cpu/cpu*/topology/thread_siblings_list | cut -s -d',' -d'-' -f2- | tr ',' '\n' | sort -un)
 do
   if [ ${cpunum} -eq 0 ] && [ ${COWARDLY} -eq 1 ]; then
     echo "Being cowardly and refusing to turn off hyperthreads because core 0 was among them"
