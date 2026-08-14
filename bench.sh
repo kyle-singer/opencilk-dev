@@ -259,4 +259,4 @@ exec {orig_stderr}>&-
 
 echo "${SCRIPT} finished"
 
-./scripts/pushover/push.sh "${SCRIPT} done" "$(date)"
+${SCRIPT_DIR}/scripts/pushover/push.sh "${SCRIPT} done" "$(date)"
